@@ -103,3 +103,4 @@ Small daily notes. Auto-appended.
 - **2026-11-22** — style: formatting pass on docstrings
 - **2026-11-23** — docs: expand logging setup section
 - **2026-11-24** — notes: tidy up docstrings
+- **2026-11-25** — notes: tidy up type hints
