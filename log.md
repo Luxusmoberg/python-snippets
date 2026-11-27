@@ -105,3 +105,4 @@ Small daily notes. Auto-appended.
 - **2026-11-24** — notes: tidy up docstrings
 - **2026-11-25** — notes: tidy up type hints
 - **2026-11-26** — chore: bump deps, cleanup session handling
+- **2026-11-27** — fix: edge case in the cache layer
