@@ -109,3 +109,4 @@ Small daily notes. Auto-appended.
 - **2026-11-28** — notes: tidy up the formatter
 - **2026-11-29** — refactor: simplify the CLI flags
 - **2026-11-30** — docs: expand type hints section
+- **2026-12-01** — docs: expand logging setup section
