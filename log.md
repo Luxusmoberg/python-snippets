@@ -111,3 +111,4 @@ Small daily notes. Auto-appended.
 - **2026-11-30** — docs: expand type hints section
 - **2026-12-01** — docs: expand logging setup section
 - **2026-12-02** — notes: revisit error reporting
+- **2026-12-03** — perf: shave a loop in logging setup
