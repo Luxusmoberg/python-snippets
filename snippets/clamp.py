@@ -24,3 +24,5 @@ def clamp(v, lo, hi):
 # revised 2026-11-19
 
 # revised 2026-11-27
+
+# revised 2026-12-05
