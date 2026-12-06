@@ -26,3 +26,5 @@ def chunk(xs, n):
 # revised 2026-11-20
 
 # revised 2026-11-28
+
+# revised 2026-12-06
