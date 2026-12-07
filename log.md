@@ -115,3 +115,4 @@ Small daily notes. Auto-appended.
 - **2026-12-04** — chore: bump deps, cleanup the test fixtures
 - **2026-12-05** — perf: shave a loop in the formatter
 - **2026-12-06** — chore: bump deps, cleanup logging setup
+- **2026-12-07** — feat: small helper for the retry logic
