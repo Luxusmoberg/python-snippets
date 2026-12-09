@@ -117,3 +117,4 @@ Small daily notes. Auto-appended.
 - **2026-12-06** — chore: bump deps, cleanup logging setup
 - **2026-12-07** — feat: small helper for the retry logic
 - **2026-12-08** — notes: tidy up the parser
+- **2026-12-09** — notes: tidy up the parser

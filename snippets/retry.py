@@ -35,3 +35,5 @@ def retry(fn, n=3, delay=0.5):
 # revised 2026-11-23
 
 # revised 2026-12-01
+
+# revised 2026-12-09
