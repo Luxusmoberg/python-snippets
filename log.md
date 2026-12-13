@@ -120,3 +120,4 @@ Small daily notes. Auto-appended.
 - **2026-12-09** — notes: tidy up the parser
 - **2026-12-10** — test: cover the CLI flags branch
 - **2026-12-12** — test: cover docstrings branch
+- **2026-12-13** — refactor: simplify docstrings
