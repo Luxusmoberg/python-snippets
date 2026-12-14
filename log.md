@@ -121,3 +121,4 @@ Small daily notes. Auto-appended.
 - **2026-12-10** — test: cover the CLI flags branch
 - **2026-12-12** — test: cover docstrings branch
 - **2026-12-13** — refactor: simplify docstrings
+- **2026-12-14** — chore: bump deps, cleanup the formatter
