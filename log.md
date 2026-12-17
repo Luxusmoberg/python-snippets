@@ -124,3 +124,4 @@ Small daily notes. Auto-appended.
 - **2026-12-14** — chore: bump deps, cleanup the formatter
 - **2026-12-15** — feat: small helper for the byte helpers
 - **2026-12-16** — style: formatting pass on the formatter
+- **2026-12-17** — fix: edge case in type hints
