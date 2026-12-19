@@ -126,3 +126,4 @@ Small daily notes. Auto-appended.
 - **2026-12-16** — style: formatting pass on the formatter
 - **2026-12-17** — fix: edge case in type hints
 - **2026-12-18** — perf: shave a loop in the CLI flags
+- **2026-12-19** — feat: small helper for logging setup
