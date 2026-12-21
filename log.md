@@ -128,3 +128,4 @@ Small daily notes. Auto-appended.
 - **2026-12-18** — perf: shave a loop in the CLI flags
 - **2026-12-19** — feat: small helper for logging setup
 - **2026-12-20** — test: cover the makefile branch
+- **2026-12-21** — chore: bump deps, cleanup the test fixtures

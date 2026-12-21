@@ -35,3 +35,5 @@ def timer(label='block'):
 # revised 2026-12-04
 
 # revised 2026-12-13
+
+# revised 2026-12-21
