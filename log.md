@@ -130,3 +130,4 @@ Small daily notes. Auto-appended.
 - **2026-12-20** — test: cover the makefile branch
 - **2026-12-21** — chore: bump deps, cleanup the test fixtures
 - **2026-12-22** — test: cover the retry logic branch
+- **2026-12-23** — docs: expand docstrings section
