@@ -33,3 +33,5 @@ def flatten(xs):
 # revised 2026-12-07
 
 # revised 2026-12-16
+
+# revised 2026-12-24
