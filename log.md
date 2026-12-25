@@ -132,3 +132,4 @@ Small daily notes. Auto-appended.
 - **2026-12-22** — test: cover the retry logic branch
 - **2026-12-23** — docs: expand docstrings section
 - **2026-12-24** — notes: tidy up the test fixtures
+- **2026-12-25** — notes: revisit session handling
