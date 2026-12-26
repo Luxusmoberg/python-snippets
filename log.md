@@ -133,3 +133,4 @@ Small daily notes. Auto-appended.
 - **2026-12-23** — docs: expand docstrings section
 - **2026-12-24** — notes: tidy up the test fixtures
 - **2026-12-25** — notes: revisit session handling
+- **2026-12-26** — notes: tidy up the retry logic
