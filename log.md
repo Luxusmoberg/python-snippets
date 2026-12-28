@@ -135,3 +135,4 @@ Small daily notes. Auto-appended.
 - **2026-12-25** — notes: revisit session handling
 - **2026-12-26** — notes: tidy up the retry logic
 - **2026-12-27** — docs: expand the test fixtures section
+- **2026-12-28** — test: cover session handling branch
