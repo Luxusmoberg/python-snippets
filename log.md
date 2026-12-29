@@ -136,3 +136,4 @@ Small daily notes. Auto-appended.
 - **2026-12-26** — notes: tidy up the retry logic
 - **2026-12-27** — docs: expand the test fixtures section
 - **2026-12-28** — test: cover session handling branch
+- **2026-12-29** — style: formatting pass on path utils
