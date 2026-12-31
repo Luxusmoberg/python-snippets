@@ -138,3 +138,4 @@ Small daily notes. Auto-appended.
 - **2026-12-28** — test: cover session handling branch
 - **2026-12-29** — style: formatting pass on path utils
 - **2026-12-30** — style: formatting pass on config loading
+- **2026-12-31** — notes: tidy up the byte helpers
