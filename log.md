@@ -140,3 +140,4 @@ Small daily notes. Auto-appended.
 - **2026-12-30** — style: formatting pass on config loading
 - **2026-12-31** — notes: tidy up the byte helpers
 - **2027-01-01** — perf: shave a loop in config loading
+- **2027-01-02** — chore: bump deps, cleanup the parser
